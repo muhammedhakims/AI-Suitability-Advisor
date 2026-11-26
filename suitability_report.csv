@@ -1,0 +1,11 @@
+id,requirement,decision,reasons,risks,first_next_step
+1,Validate PAN number format,No AI (rules/code),Fixed rules or a direct calculation are enough.,Incorrect rules or invalid inputs.,Write the rules and test valid and invalid inputs.
+2,Predict customer cancellations,Classical ML,The task learns patterns from past data to predict an outcome.,Poor training data or changing patterns may reduce accuracy.,Check historical data quality and prediction labels.
+3,Summarise support emails,Generative AI,The task needs text generation or summarisation.,Answers may be incorrect or expose private information.,Prepare approved documents and define answer checks.
+4,Detect defects in product photos,Deep Learning,The task needs visual pattern recognition.,Poor photos or missing defect examples may cause missed defects.,Collect and label representative product photos.
+5,Calculate GST on an invoice,No AI (rules/code),Fixed rules or a direct calculation are enough.,Incorrect rules or invalid inputs.,Write the rules and test valid and invalid inputs.
+6,Forecast weekly product demand,Classical ML,The task learns patterns from past data to predict an outcome.,Poor training data or changing patterns may reduce accuracy.,Check historical data quality and prediction labels.
+7,Answer HR questions from policy PDF,Generative AI,The task needs text generation or summarisation.,Answers may be incorrect or expose private information.,Prepare approved documents and define answer checks.
+8,Sort invoices by amount,No AI (rules/code),Fixed rules or a direct calculation are enough.,Incorrect rules or invalid inputs.,Write the rules and test valid and invalid inputs.
+9,Prepare monthly sales dashboard,Analytics/BI,The task mainly summarises historical data.,Old or inconsistent data may mislead users.,Agree on KPIs and find the source data.
+10,Identify unusual expense claims,Classical ML,The task learns patterns from past data to predict an outcome.,Poor training data or changing patterns may reduce accuracy.,Check historical data quality and prediction labels.
